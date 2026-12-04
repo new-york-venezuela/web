@@ -3,7 +3,7 @@ title: "Proveedor pan de molde Navidad Caracas | Alimentos New York"
 description: "Proveedor pan de molde Navidad Caracas: maximiza ventas con panes especiales y consejos para tu anaquel navide\u00f1o."
 pubDate: 2026-12-01
 author: "Eugenio D."
-draft: true
+draft: false
 slug: "preparando-anaquel-navideno-rotacion-panes-diciembre"
 tags: []
 relatedIssue: 34
