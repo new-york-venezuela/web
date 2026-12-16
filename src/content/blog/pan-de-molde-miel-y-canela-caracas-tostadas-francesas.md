@@ -3,7 +3,7 @@ title: "Pan de molde miel y canela Caracas | Alimentos New York"
 description: "Pan de molde miel y canela Caracas: descubre d\u00f3nde comprarlo y c\u00f3mo hacer tostadas francesas deliciosas. Visita Panader\u00eda Nueva York."
 pubDate: 2026-12-08
 author: "Eugenio D."
-draft: true
+draft: false
 slug: "pan-de-molde-miel-y-canela-caracas-tostadas-francesas"
 tags: []
 relatedIssue: 35
