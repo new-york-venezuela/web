@@ -3,12 +3,11 @@ title: "Torta de queso para cenas Navidad Caracas | Alimentos New York"
 description: "Torta de queso para cenas Navidad Caracas: descubre d\u00f3nde comprar el mejor cheesecake navide\u00f1o en Panader\u00eda Nueva York."
 pubDate: 2026-12-22
 author: "Eugenio D."
-draft: true
+draft: false
 slug: "cheesecake-navidad-mesa-fin-ano-formato-1500g"
 tags: []
 relatedIssue: 37
 postId: "post-021"
-ogImage: "/productos/torta-queso-new-york-fresa"
 ---
 
 ## ¿Dónde comprar la mejor torta de queso para cenas de Navidad en Caracas?
@@ -22,8 +21,6 @@ Para quienes buscan una torta de queso para cenas navideñas en Caracas, los sup
 ### Variedades de cheesecake para Navidad
 
 En Alimentos New York ofrecemos alternativas que se adaptan a diferentes gustos. La Torta de Queso New York - Fresa es otra opción destacada, ideal para quienes prefieren un toque frutal con su mermelada de fresa artesanal. Ambas tortas, tanto de chocolate como de fresa, son productos premium que garantizan una experiencia cremosa y equilibrada.
-
-![Torta de Queso New York - Chocolate](/productos/torta-queso-new-york-fresa)
 
 ## Cheesecake navideño en Caracas: tradición y sabor
 
